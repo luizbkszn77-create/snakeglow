@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Snake Glow</title>
+<link rel="stylesheet" href="style.css">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+</head>
+<body>
+
+<div id="menu" class="screen">
+    <h1>🐍 Snake Glow</h1>
+
+    <label>Skin</label><br>
+    <select id="skin">
+        <option value="cyan">Cyan Glow</option>
+        <option value="green">Matrix Glow</option>
+        <option value="fire">Fire Glow</option>
+        <option value="rgb">RGB Glow</option>
+    </select><br>
+
+    <button onclick="startGame()">Jogar</button>
+</div>
+
+<div id="hud" class="hidden">
+    Pontos: <span id="score">0</span>
+</div>
+
+<canvas id="game" width="400" height="400" class="hidden"></canvas>
+
+<div id="gameover" class="screen hidden">
+    <h2>💀 Game Over</h2>
+    <p>Pontos: <span id="finalScore">0</span></p>
+    <button onclick="restart()">Reiniciar</button>
+    <button onclick="backToMenu()">Menu</button>
+</div>
+
+<!-- JOYSTICK -->
+<div id="joystick">
+    <div id="stick"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
